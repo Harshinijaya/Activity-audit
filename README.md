@@ -40,7 +40,7 @@ To identify storage assets in AWS S3 and Microsoft Azure Blob Storage, identify 
 
 **Screenshot: S3 bucket overview.**
 
-<img width="1447" height="736" alt="image" src="https://github.com/user-attachments/assets/b9cbd002-69eb-4ef7-8827-603b09093a08" />
+
 
 ### Step 3: Check Block Public Access
 1. Open the S3 bucket.
@@ -55,7 +55,7 @@ To identify storage assets in AWS S3 and Microsoft Azure Blob Storage, identify 
 **Screenshot: Block Public Access settings.**
 
 
-<img width="1456" height="735" alt="image" src="https://github.com/user-attachments/assets/575176fa-42ab-4ebb-bb4a-0530ab0fc47c" />
+<img width="1802" height="862" alt="image" src="https://github.com/user-attachments/assets/3d80774b-c263-4384-b2e3-5055380c0421" />
 
 ### Step 4: Check Bucket Versioning
 1. Select the **Properties** tab.
@@ -67,8 +67,8 @@ To identify storage assets in AWS S3 and Microsoft Azure Blob Storage, identify 
 **Security purpose:** Versioning helps recover previous versions of objects after accidental deletion or modification.
 
 **Screenshot: Bucket Versioning.**
-<img width="1535" height="780" alt="image" src="https://github.com/user-attachments/assets/6ae729c4-e2d0-450d-b861-abe5c53bb9a5" />
 
+<img width="1791" height="857" alt="image" src="https://github.com/user-attachments/assets/885b1a97-1036-4c67-9de2-552682e32535" />
 
 ### Step 5: Check Default Encryption
 1. Stay in the **Properties** tab.
@@ -84,7 +84,9 @@ To identify storage assets in AWS S3 and Microsoft Azure Blob Storage, identify 
 
 **Screenshot: Default Encryption.**
 
-<img width="1535" height="779" alt="image" src="https://github.com/user-attachments/assets/c871be88-31e1-497a-8adf-28df790f97fc" />
+<img width="1800" height="863" alt="image" src="https://github.com/user-attachments/assets/18ca59fa-3442-4571-a62d-c27799f3bc67" />
+
+
 
 ### Step 6: Check Bucket Policy
 1. Select **Permissions**.
@@ -99,7 +101,7 @@ To identify storage assets in AWS S3 and Microsoft Azure Blob Storage, identify 
 
 **Screenshot: Bucket Policy section.**
 
-<img width="1535" height="782" alt="image" src="https://github.com/user-attachments/assets/35d6be05-3fad-4bdf-8383-9c309c365b43" />
+<img width="1802" height="867" alt="image" src="https://github.com/user-attachments/assets/a37fe19e-d1a7-4776-afe9-a4624adde967" />
 
 ### Step 7: Check Object Ownership and ACL
 1. In **Permissions**, locate **Object Ownership**.
@@ -113,7 +115,8 @@ This means:
 * Access is controlled using policies.
 
 **Screenshot: Object Ownership.**
-<img width="1535" height="782" alt="image" src="https://github.com/user-attachments/assets/35d6be05-3fad-4bdf-8383-9c309c365b43" />
+<img width="1792" height="852" alt="image" src="https://github.com/user-attachments/assets/2c10df46-9f08-4bb7-bb2a-211a66759545" />
+
 
 
 ### Step 8: Check Server Access Logging
@@ -127,7 +130,8 @@ This means:
 
 **Screenshot: Server Access Logging.**
 
-<img width="1535" height="782" alt="image" src="https://github.com/user-attachments/assets/af288a12-717c-4f31-baa2-e2302e2d6106" />
+<img width="1811" height="858" alt="image" src="https://github.com/user-attachments/assets/15899112-fd98-4c71-86b4-17b8b72b61ab" />
+
 
 
 ---
@@ -138,7 +142,7 @@ This means:
 Students should capture:
 
 **1. S3 Bucket overview**
-<img width="1797" height="861" alt="image" src="https://github.com/user-attachments/assets/303f34ef-5810-4f14-b871-1a1a8d638ef2" />
+
 
 
 
@@ -166,7 +170,8 @@ Students should capture:
 
 
 **6. Object Ownership / ACL**
-<img width="1796" height="857" alt="image" src="https://github.com/user-attachments/assets/0e60fb68-8b6d-4ff8-9947-eaae54dbb36c" />
+<img width="1792" height="852" alt="image" src="https://github.com/user-attachments/assets/64dab2ac-7304-4aee-8005-3b47d5e1aaf8" />
+
 
 
 
